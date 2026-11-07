@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Louvrelet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#view">Skip to content</a>
+    <header class="top">
+      <a class="logo" href="#/">LOUVRELET</a>
+      <nav aria-label="Main">
+        <a href="#/search" data-nav="search">Collection</a>
+        <a href="#/saved" data-nav="saved">My saved <span id="savedCount">0</span></a>
+      </nav>
+    </header>
+    <main id="view" tabindex="-1"></main>
+    <footer class="foot">
+      <div>
+        <strong>Explore</strong><a href="#/search?type=Painting">Paintings</a
+        ><a href="#/search?type=Sculpture">Sculpture</a><a href="#/search?type=Print">Prints</a>
+      </div>
+      <div><strong>Your collection</strong><a href="#/saved">My saved works</a></div>
+      <p>
+        Collection data and images from the Cleveland Museum of Art Open Access API. CC0 works only.
+      </p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
