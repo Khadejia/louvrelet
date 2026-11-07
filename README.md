@@ -46,9 +46,6 @@ By consuming the Cleveland Museum of Art’s Public API, Louvrelet provides cura
 
 ## Screenshots
 
-### Home Page
-![Home Preview](docs/screenshot-homepage.png)
-
 ### Search & Filters
 ![Search Screen](docs/screenshot-search.png)
 
